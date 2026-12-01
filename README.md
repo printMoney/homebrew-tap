@@ -36,6 +36,18 @@ Update with `brew upgrade --cask wiretapper`. Uninstall with `brew uninstall --c
 
 Requires macOS 14.4 or newer.
 
+## Cratedigger
+
+[Cratedigger](https://github.com/printMoney/cratedigger) downloads music and video with yt-dlp.
+
+```bash
+brew install --cask cratedigger
+```
+
+Update with `brew upgrade --cask cratedigger`. Uninstall with `brew uninstall --cask cratedigger` (add `--zap` to also remove its settings, history and tools; your music and videos stay).
+
+Requires a Mac with Apple Silicon and macOS 26 or newer.
+
 ## ritmos
 
 [ritmos](https://github.com/printMoney/ritmos-personal-script) is a personal script that builds QuickToggles, a menu bar app that keeps your display awake, switches F1–F12 to standard function keys and toggles Night Mode.
