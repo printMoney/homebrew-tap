@@ -12,6 +12,18 @@ brew trust printmoney/tap
 
 Homebrew asks you to trust third-party taps once before installing from them.
 
+## Alex
+
+[Alex](https://github.com/printMoney/alex) is a lightweight, 100% local AI chat app for Apple Silicon Macs powered by Ollama.
+
+```bash
+brew install --cask alex
+```
+
+Update with `brew upgrade --cask alex`. Uninstall with `brew uninstall --cask alex` (add `--zap` to also remove its app preferences while keeping your local chats and instructions in `~/Alex/`).
+
+Requires a Mac with Apple Silicon and macOS 15 or newer.
+
 ## Volume Rocker
 
 [Volume Rocker](https://github.com/printMoney/volume-rocker) gives every app on your Mac its own volume control.
