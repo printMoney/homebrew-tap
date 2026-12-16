@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "alex" do
-  version "1.0.0"
-  sha256 "c5d7036d082d03545632a470dbf84e235a5245723394ea7168cc368c4b7b43b5"
+  version "1.0.1"
+  sha256 "f6a64a9e4a605760e8923497e09a3583aad077a26841f80b95f9c002b053988b"
 
   url "https://github.com/printMoney/alex/releases/download/v#{version}/Alex-#{version}-arm64.zip"
   name "Alex"
